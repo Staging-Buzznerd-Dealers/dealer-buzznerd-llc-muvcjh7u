@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "props": {
+        "headingLevel": 1,
+        "eyebrow": "Trucks · Parts · Service",
+        "headline": "Your trusted partner on the road.",
+        "subhead": "New and used trucks, expert service, and genuine parts — all from one dealer you can rely on.",
+        "showSearch": true,
+        "ctas": [{ "ctaId": "browse-inventory" }, { "ctaId": "request-quote", "style": "secondary" }]
+      }
+    },
+    {
+      "id": "quick",
+      "type": "iconGrid",
+      "props": {
+        "heading": "How can we help?",
+        "items": [
+          {
+            "label": "In-stock inventory",
+            "desc": "New and used trucks and trailers, priced and ready to move.",
+            "url": "/store"
+          },
+          {
+            "label": "Parts counter",
+            "desc": "OEM and aftermarket parts, shipped or ready at the counter.",
+            "url": "/store"
+          },
+          {
+            "label": "Service & repair",
+            "desc": "Factory-trained technicians for inspections, warranty and repair.",
+            "url": "/contact"
+          },
+          {
+            "label": "Financing",
+            "desc": "Flexible terms for owner-operators, with fast pre-approval.",
+            "url": "/contact"
+          }
+        ]
+      }
+    },
+    {
+      "id": "featured",
+      "type": "widget",
+      "props": {
+        "widget": "inventory-carousel",
+        "config": { "heading": "Featured inventory", "source": "featured", "limit": 8, "layout": "grid" }
+      }
+    },
+    {
+      "id": "band",
+      "type": "statBand",
+      "props": {
+        "heading": "Keeping your fleet on the road",
+        "body": "Every unit we sell is inspected in our own shop. When you buy from us you get a direct line to the people who worked on it.",
+        "ctas": [{ "ctaId": "about-us" }],
+        "stats": [
+          { "value": "39", "label": "Years in business" },
+          { "value": "12k+", "label": "Units delivered" },
+          { "value": "4", "label": "Sales & service centers" },
+          { "value": "48hr", "label": "Avg. parts turnaround" }
+        ]
+      }
+    },
+    {
+      "id": "locations",
+      "type": "widget",
+      "props": {
+        "widget": "locations-map",
+        "config": { "heading": "Find a location", "showMap": true }
+      }
+    },
+    {
+      "id": "contact-row",
+      "type": "row",
+      "props": {
+        "align": "start",
+        "columns": [
+          [
+            {
+              "id": "contact-copy",
+              "type": "heading",
+              "props": { "text": "Talk to someone who knows the equipment", "headingLevel": 2 }
+            },
+            {
+              "id": "contact-text",
+              "type": "text",
+              "props": {
+                "text": "Tell us what the job needs and we will spec it, price it and tell you honestly what is in stock.\n\nPrefer the phone? <a href=\"tel:+15551234567\">Call us</a> during business hours."
+              }
+            }
+          ],
+          [
+            {
+              "id": "contact-form",
+              "type": "form",
+              "props": { "formId": "request-info" }
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

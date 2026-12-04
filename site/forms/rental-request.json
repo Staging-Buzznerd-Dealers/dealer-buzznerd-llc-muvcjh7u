@@ -1,0 +1,72 @@
+{
+  "id": "rental-request",
+  "name": "Request reservation",
+  "status": "live",
+  "system": true,
+  "pdpContext": true,
+  "surfaces": [
+    "pdp",
+    "page"
+  ],
+  "intent": "rental-request",
+  "submitLabel": "Request reservation",
+  "successMessage": "Thanks — the branch will confirm availability and the rate. Nothing is booked until they do.",
+  "consent": {
+    "enabled": false,
+    "required": false,
+    "text": "By submitting you agree to be contacted about this inquiry. We never share your information."
+  },
+  "fields": [
+    {
+      "id": "rr-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "rr-email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "rr-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "rr-message",
+      "type": "paragraph",
+      "label": "Anything to add?",
+      "required": false
+    },
+    {
+      "id": "rr-from",
+      "type": "date",
+      "label": "From",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "rr-to",
+      "type": "date",
+      "label": "To",
+      "required": true,
+      "width": "half"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "rr-default",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "salesperson",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
